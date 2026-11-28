@@ -36,7 +36,7 @@
 
 2pcs    Pin header (40pin)
 
-1pcs    Precision Potentiometer
+1pcs    Precision Trimmer Potentiometer MultiTurn 3296W 2K (W202) BAOTER XCHC Electron
 2pcs    Photoresistor
 1pcs    Thermistor
 
