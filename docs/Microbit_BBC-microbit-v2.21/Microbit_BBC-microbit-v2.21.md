@@ -1,4 +1,4 @@
-# Microbit_BBC-microbit-v2:
+# Microbit BBC micro:bit-v2.21
 
 ## References
 
